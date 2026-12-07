@@ -4,6 +4,9 @@ Booster,Booster,,False,Concealed Insertion,Redacted Regiment,True,https://helldi
 Booster,Booster,,False,Dead Sprint,Truth Enforcers,True,https://helldivers.wiki.gg/images/Dead_Sprint_Booster_Icon.svg
 Booster,Booster,,False,Experimental Infusion,Viper Commandos,True,https://helldivers.wiki.gg/images/Experimental_Infusion_Booster_Icon.svg
 Booster,Booster,,False,Expert Extraction Pilot,Democratic Detonation,True,https://helldivers.wiki.gg/images/Expert_Extraction_Pilot_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Gunner,,False,https://helldivers.wiki.gg/images/FRV_Support_Gunner_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Incinerator,,False,https://helldivers.wiki.gg/images/FRV_Support_Incinerator_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Supply,,False,https://helldivers.wiki.gg/images/FRV_Support_Supply_Booster_Icon.svg
 Booster,Booster,,False,Firebomb Hellpods,Freedom's Flame,True,https://helldivers.wiki.gg/images/Firebomb_Hellpods_Booster_Icon.svg
 Booster,Booster,,False,Flexible Reinforcement Budget,Steeled Veterans,True,https://helldivers.wiki.gg/images/Flexible_Reinforcement_Budget_Booster_Icon.svg
 Booster,Booster,,False,Hellpod Space Optimization,Helldivers Mobilize!,True,https://helldivers.wiki.gg/images/Hellpod_Space_Optimization_Booster_Icon.svg
@@ -112,10 +115,11 @@ Strategem,Vehicle,Emancipator Exosuit,False,EXO-49 Emancipator Exosuit,Robotics 
 Strategem,Vehicle,Lumberer Exosuit,False,EXO-51 Lumberer Exosuit,Exo Experts,True,https://helldivers.wiki.gg/images/Lumberer_Exosuit_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Breakthrough Exosuit,False,EXO-55 Breakthrough Exosuit,Exo Experts,True,https://helldivers.wiki.gg/images/Breakthrough_Exosuit_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Gunner FRV,False,M-102 Gunner FRV,Hangar,False,https://helldivers.wiki.gg/images/Fast_Recon_Vehicle_Stratagem_Icon_Background.svg
-Strategem,Vehicle,Supply FRV,False,M-103 Supply FRV,Hanger,False,https://helldivers.wiki.gg/images/Supply_FRV_Stratagem_Icon_Background.svg
+Strategem,Vehicle,Supply FRV,False,M-103 Supply FRV,Hangar,False,https://helldivers.wiki.gg/images/Supply_FRV_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Incinerator FRV,False,M-104 Incinerator FRV,Serene Guardian Campaign,False,https://helldivers.wiki.gg/images/Incinerator_FRV_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Maelstrom,False,TD-110 Maelstrom,Armored Eagle,False,https://helldivers.wiki.gg/images/Maelstrom_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Bastion MK XVI,False,TD-220 Bastion MK XVI,Hangar,False,https://helldivers.wiki.gg/images/Bastion_MK_XVI_Stratagem_Icon_Background.svg
+Weapon,Grenade,Standard,False,BE-3 Hive,Helldrivers,False,
 Weapon,Grenade,Standard,False,G-10 Incendiary,Steeled Veterans,True,https://helldivers.wiki.gg/images/G-10_Incendiary_Throwable_Render.png
 Weapon,Grenade,Special,False,G-109 Urchin,Force of Law,True,https://helldivers.wiki.gg/images/G-109_Urchin_Throwable_Render.png
 Weapon,Grenade,Special,False,G-11 Caltrops,Scope of Authority,True,https://helldivers.wiki.gg/images/G-11_Caltrops_Throwable_Render.png
@@ -162,6 +166,7 @@ Weapon,Primary,Energy-Based,False,LAS-12 Sai,Superstore,False,https://helldivers
 Weapon,Primary,Energy-Based,False,LAS-13 Trident,Siege Breakers,True,https://helldivers.wiki.gg/images/LAS-13_Trident_Primary_Render.png
 Weapon,Primary,Energy-Based,False,LAS-16 Sickle,Cutting Edge,True,https://helldivers.wiki.gg/images/LAS-16_Sickle_Primary_Render.png
 Weapon,Primary,Energy-Based,False,LAS-17 Double-Edge Sickle,Servants of Freedom,True,https://helldivers.wiki.gg/images/LAS-17_Double-Edge_Sickle_Primary_Render.png
+Weapon,Primary,Energy-Based,False,LAS-22 Shear,Helldrivers,False,
 Weapon,Primary,Energy-Based,False,LAS-5 Scythe,Helldivers Mobilize!,True,https://helldivers.wiki.gg/images/LAS-5_Scythe_Primary_Render.png
 Weapon,Primary,Submachine Guns,False,M7S SMG,Obedient Democracy Support Troopers,True,https://helldivers.wiki.gg/images/M7S_SMG_Primary_Render.png
 Weapon,Primary,Shotguns,False,M90A Shotgun,Obedient Democracy Support Troopers,True,https://helldivers.wiki.gg/images/M90A_Shotgun_Primary_Render.png
