@@ -4,9 +4,9 @@ Booster,Booster,,False,Concealed Insertion,Redacted Regiment,True,https://helldi
 Booster,Booster,,False,Dead Sprint,Truth Enforcers,True,https://helldivers.wiki.gg/images/Dead_Sprint_Booster_Icon.svg
 Booster,Booster,,False,Experimental Infusion,Viper Commandos,True,https://helldivers.wiki.gg/images/Experimental_Infusion_Booster_Icon.svg
 Booster,Booster,,False,Expert Extraction Pilot,Democratic Detonation,True,https://helldivers.wiki.gg/images/Expert_Extraction_Pilot_Booster_Icon.svg
-Booster,Booster,,False,FRV Support: Gunner,,False,https://helldivers.wiki.gg/images/FRV_Support_Gunner_Booster_Icon.svg
-Booster,Booster,,False,FRV Support: Incinerator,,False,https://helldivers.wiki.gg/images/FRV_Support_Incinerator_Booster_Icon.svg
-Booster,Booster,,False,FRV Support: Supply,,False,https://helldivers.wiki.gg/images/FRV_Support_Supply_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Gunner,Helldrivers,True,https://helldivers.wiki.gg/images/FRV_Support_Gunner_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Incinerator,Helldrivers,True,https://helldivers.wiki.gg/images/FRV_Support_Incinerator_Booster_Icon.svg
+Booster,Booster,,False,FRV Support: Supply,Helldrivers,True,https://helldivers.wiki.gg/images/FRV_Support_Supply_Booster_Icon.svg
 Booster,Booster,,False,Firebomb Hellpods,Freedom's Flame,True,https://helldivers.wiki.gg/images/Firebomb_Hellpods_Booster_Icon.svg
 Booster,Booster,,False,Flexible Reinforcement Budget,Steeled Veterans,True,https://helldivers.wiki.gg/images/Flexible_Reinforcement_Budget_Booster_Icon.svg
 Booster,Booster,,False,Hellpod Space Optimization,Helldivers Mobilize!,True,https://helldivers.wiki.gg/images/Hellpod_Space_Optimization_Booster_Icon.svg
@@ -82,9 +82,11 @@ Strategem,Support Weapon,Anti-Materiel Rifle,False,APW-1 Anti-Materiel Rifle,Pat
 Strategem,Support Weapon,Arc Thrower,False,ARC-3 Arc Thrower,Engineering Bay,False,https://helldivers.wiki.gg/images/Arc_Thrower_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,Cremator,True,B/FLAM-80 Cremator,Entrenched Division,True,https://helldivers.wiki.gg/images/Cremator_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,B/MD C4 Pack,True,B/MD C4 Pack,Redacted Regiment,True,https://helldivers.wiki.gg/images/C4_Pack_Stratagem_Icon_Background.svg
+Strategem,Support Weapon,Stone Burner,False,BOM-30 Stone Burner,Desert Legionnaires,False,
 Strategem,Support Weapon,One True Flag,False,CQC-1 One True Flag,Masters of Ceremony,True,https://helldivers.wiki.gg/images/One_True_Flag_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,Breaching Hammer,False,CQC-20 Breaching Hammer,Siege Breakers,True,https://helldivers.wiki.gg/images/Breaching_Hammer_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,Defoliation Tool,False,CQC-9 Defoliation Tool,Python Commandos,True,https://helldivers.wiki.gg/images/Defoliation_Tool_Stratagem_Icon_Background.svg
+Strategem,Support Weapon,Shield Piercer,False,DI-2 Shield Piercer,Desert Legionnaires,False,
 Strategem,Support Weapon,Expendable,False,EAT-17 Expendable Anti-Tank,Patriotic Administration Center,False,https://helldivers.wiki.gg/images/Expendable_Anti-Tank_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,Expendable,False,EAT-411 Leveller,Siege Breakers,True,https://helldivers.wiki.gg/images/Leveller_Stratagem_Icon_Background.svg
 Strategem,Support Weapon,Expendable,False,EAT-700 Expendable Napalm,Dust Devils,True,https://helldivers.wiki.gg/images/Expendable_Napalm_Stratagem_Icon_Background.svg
@@ -119,7 +121,7 @@ Strategem,Vehicle,Supply FRV,False,M-103 Supply FRV,Hangar,False,https://helldiv
 Strategem,Vehicle,Incinerator FRV,False,M-104 Incinerator FRV,Serene Guardian Campaign,False,https://helldivers.wiki.gg/images/Incinerator_FRV_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Maelstrom,False,TD-110 Maelstrom,Armored Eagle,False,https://helldivers.wiki.gg/images/Maelstrom_Stratagem_Icon_Background.svg
 Strategem,Vehicle,Bastion MK XVI,False,TD-220 Bastion MK XVI,Hangar,False,https://helldivers.wiki.gg/images/Bastion_MK_XVI_Stratagem_Icon_Background.svg
-Weapon,Grenade,Standard,False,BE-3 Hive,Helldrivers,False,
+Weapon,Grenade,Special,False,BE-3 Hive,Helldrivers,True,https://helldivers.wiki.gg/images/BE-3_Hive_Throwable_Icon.png
 Weapon,Grenade,Standard,False,G-10 Incendiary,Steeled Veterans,True,https://helldivers.wiki.gg/images/G-10_Incendiary_Throwable_Render.png
 Weapon,Grenade,Special,False,G-109 Urchin,Force of Law,True,https://helldivers.wiki.gg/images/G-109_Urchin_Throwable_Render.png
 Weapon,Grenade,Special,False,G-11 Caltrops,Scope of Authority,True,https://helldivers.wiki.gg/images/G-11_Caltrops_Throwable_Render.png
@@ -158,6 +160,7 @@ Weapon,Primary,Assault Rifles,False,AR/GL-21 One-Two,Python Commandos,True,https
 Weapon,Primary,Energy-Based,False,ARC-12 Blitzer,Cutting Edge,True,https://helldivers.wiki.gg/images/ARC-12_Blitzer_Primary_Render.png
 Weapon,Primary,Assault Rifles,False,BR-14 Adjudicator,Democratic Detonation,True,https://helldivers.wiki.gg/images/BR-14_Adjudicator_Primary_Render.png
 Weapon,Primary,Explosives,False,CB-9 Exploding Crossbow,Democratic Detonation,True,https://helldivers.wiki.gg/images/CB-9_Exploding_Crossbow_Primary_Render.png
+Weapon,Primary,Energy-Based,False,CE-96 Lasgun,Desert Legionnaires,False,https://helldivers.wiki.gg/images/CE-96_Lasgun_Primary_Render.png
 Weapon,Primary,Shotguns,False,DBS-2 Double Freedom,Superstore,False,https://helldivers.wiki.gg/images/DBS-2_Shotgun_Primary_Render.png
 Weapon,Primary,Special,False,FLAM-66 Torcher,Freedom's Flame,True,https://helldivers.wiki.gg/images/FLAM-66_Torcher_Primary_Render.png
 Weapon,Primary,Explosives,False,GL-15 Evictor,Ironclad Democracy,True,https://helldivers.wiki.gg/images/GL-15_Evictor_Primary_Render.png
@@ -166,7 +169,7 @@ Weapon,Primary,Energy-Based,False,LAS-12 Sai,Superstore,False,https://helldivers
 Weapon,Primary,Energy-Based,False,LAS-13 Trident,Siege Breakers,True,https://helldivers.wiki.gg/images/LAS-13_Trident_Primary_Render.png
 Weapon,Primary,Energy-Based,False,LAS-16 Sickle,Cutting Edge,True,https://helldivers.wiki.gg/images/LAS-16_Sickle_Primary_Render.png
 Weapon,Primary,Energy-Based,False,LAS-17 Double-Edge Sickle,Servants of Freedom,True,https://helldivers.wiki.gg/images/LAS-17_Double-Edge_Sickle_Primary_Render.png
-Weapon,Primary,Energy-Based,False,LAS-22 Shear,Helldrivers,False,
+Weapon,Primary,Energy-Based,False,LAS-22 Shear,Helldrivers,True,https://helldivers.wiki.gg/images/LAS-22_Shear_Primary_Render.png
 Weapon,Primary,Energy-Based,False,LAS-5 Scythe,Helldivers Mobilize!,True,https://helldivers.wiki.gg/images/LAS-5_Scythe_Primary_Render.png
 Weapon,Primary,Submachine Guns,False,M7S SMG,Obedient Democracy Support Troopers,True,https://helldivers.wiki.gg/images/M7S_SMG_Primary_Render.png
 Weapon,Primary,Shotguns,False,M90A Shotgun,Obedient Democracy Support Troopers,True,https://helldivers.wiki.gg/images/M90A_Shotgun_Primary_Render.png
@@ -207,6 +210,7 @@ Weapon,Secondary,Melee,False,CQC-2 Saber,Masters of Ceremony,True,https://helldi
 Weapon,Secondary,Melee,False,CQC-30 Stun Baton,Superstore,False,https://helldivers.wiki.gg/images/CQC-30_Stun_Baton_Secondary_Render.png
 Weapon,Secondary,Melee,False,CQC-42 Machete,Superstore,False,https://helldivers.wiki.gg/images/CQC-42_Machete_Secondary_Render.png
 Weapon,Secondary,Melee,False,CQC-5 Combat Hatchet,Superstore,False,https://helldivers.wiki.gg/images/CQC-5_Combat_Hatchet_Secondary_Render.png
+Weapon,Secondary,Melee,False,CQC-63 Crysknife,Desert Legionnaires,False,https://helldivers.wiki.gg/images/CQC-63_Crysknife_Secondary_Render.png
 Weapon,Secondary,Melee,False,Entrenchment Tool,,False,https://helldivers.wiki.gg/images/CQC-73_Entrenchment_Tool_Secondary_Render.png
 Weapon,Secondary,Special,False,GP-20 Ultimatum,Servants of Freedom,True,https://helldivers.wiki.gg/images/GP-20_Ultimatum_Secondary_Render.png
 Weapon,Secondary,Special,False,GP-31 Grenade Pistol,Democratic Detonation,True,https://helldivers.wiki.gg/images/GP-31_Grenade_Pistol_Secondary_Render.png
